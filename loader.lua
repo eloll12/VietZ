@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/eloII12/VietHub/main/main.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/eloll12/VietZ/main/main.lua"))()
